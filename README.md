@@ -9,6 +9,7 @@ Each session comprises two sections. First, everyone reads independently. Then, 
 List of presentations, presenter name, and the chosen topics is available in the following document:
 
 - [Presentations](/Presentations.md)
+- [Image Coding](/Presentations/ImageCoding/ImageCoding.md)
 
 ## Resources
 
