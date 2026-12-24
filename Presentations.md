@@ -31,3 +31,4 @@
 | JOSE, JWS, and JWE                         | [Ali Shafiee](https://github.com/AliShafiee)              | 21 Jul 2026      | 30 Tir 1405         | [JOSE, JWS, and JWE](Presentations/JOSE/JOSE-JWS-JWE.md)                            |
 | Foundation Models                          | [Ali Shafiee](https://github.com/AliShafiee)              | 22 Sep 2026      | 31 Shahrivar 1405   | [Foundation Models](Presentations/FoundationModels/Foundation-Models.md)            |
 | WebRTC                                     | [HEssam](https://github.com/helloitshessam)               | 01 DEC 2026      | 10 Azar 1405.       | [WebRTC](Presentations/WebRTC.md)                                                    |
+| Apple Network Framework                    | [Alireza Asadi](https://github.com/Mr-Alirezaa)           | 22 Dec 2026      | 1 Dey 1405          | [Apple Network Framework](Presentations/NetworkFramework/NetworkFramework.md)           |

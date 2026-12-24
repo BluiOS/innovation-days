@@ -1,0 +1,380 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00000000000000000000000F /* App/DemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* App/DemoApp.swift */; };
+		000000000000000000000010 /* App/Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* App/Session.swift */; };
+		000000000000000000000011 /* Shared/Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* Shared/Protocol.swift */; };
+		000000000000000000000018 /* Lab/NetworkLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* Lab/NetworkLab.swift */; };
+		000000000000000000000019 /* Shared/Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* Shared/Protocol.swift */; };
+		000000000000000000000020 /* Tests/ProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* Tests/ProtocolTests.swift */; };
+		000000000000000000000031 /* Shared/LabExamples.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000030 /* Shared/LabExamples.swift */; };
+		000000000000000000000032 /* Shared/LabExamples.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000030 /* Shared/LabExamples.swift */; };
+		000000000000000000000034 /* Shared/Framing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000033 /* Shared/Framing.swift */; };
+		000000000000000000000035 /* Shared/Framing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000033 /* Shared/Framing.swift */; };
+		000000000000000000000037 /* Shared/TCPFramedStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000036 /* Shared/TCPFramedStream.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000000000027 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000029 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000017;
+			remoteInfo = NetworkFrameworkDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* App/DemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/DemoApp.swift; sourceTree = "<group>"; };
+		000000000000000000000002 /* App/Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Session.swift; sourceTree = "<group>"; };
+		000000000000000000000003 /* Shared/Protocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Protocol.swift; sourceTree = "<group>"; };
+		000000000000000000000004 /* Lab/NetworkLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lab/NetworkLab.swift; sourceTree = "<group>"; };
+		000000000000000000000005 /* Tests/ProtocolTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/ProtocolTests.swift; sourceTree = "<group>"; };
+		000000000000000000000006 /* App/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = App/Info.plist; sourceTree = "<group>"; };
+		000000000000000000000007 /* NetworkFrameworkDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NetworkFrameworkDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000008 /* NetworkLab */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = NetworkLab; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000009 /* NetworkFrameworkDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NetworkFrameworkDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000030 /* Shared/LabExamples.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/LabExamples.swift; sourceTree = "<group>"; };
+		000000000000000000000033 /* Shared/Framing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Framing.swift; sourceTree = "<group>"; };
+		000000000000000000000036 /* Shared/TCPFramedStream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/TCPFramedStream.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000013 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000022 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00000000000000000000000A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000007 /* NetworkFrameworkDemo.app */,
+				000000000000000000000008 /* NetworkLab */,
+				000000000000000000000009 /* NetworkFrameworkDemoTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000B = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* App/DemoApp.swift */,
+				000000000000000000000002 /* App/Session.swift */,
+				000000000000000000000003 /* Shared/Protocol.swift */,
+				000000000000000000000004 /* Lab/NetworkLab.swift */,
+				000000000000000000000005 /* Tests/ProtocolTests.swift */,
+				000000000000000000000006 /* App/Info.plist */,
+				000000000000000000000030 /* Shared/LabExamples.swift */,
+				000000000000000000000033 /* Shared/Framing.swift */,
+				000000000000000000000036 /* Shared/TCPFramedStream.swift */,
+				00000000000000000000000A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000017 /* NetworkFrameworkDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000016 /* Build configuration list for PBXNativeTarget "NetworkFrameworkDemo" */;
+			buildPhases = (
+				000000000000000000000012 /* Sources */,
+				000000000000000000000013 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NetworkFrameworkDemo;
+			productName = NetworkFrameworkDemo;
+			productReference = 000000000000000000000007 /* NetworkFrameworkDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		00000000000000000000001F /* NetworkLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000001E /* Build configuration list for PBXNativeTarget "NetworkLab" */;
+			buildPhases = (
+				00000000000000000000001A /* Sources */,
+				00000000000000000000001B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NetworkLab;
+			productName = NetworkLab;
+			productReference = 000000000000000000000008 /* NetworkLab */;
+			productType = "com.apple.product-type.tool";
+		};
+		000000000000000000000026 /* NetworkFrameworkDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000025 /* Build configuration list for PBXNativeTarget "NetworkFrameworkDemoTests" */;
+			buildPhases = (
+				000000000000000000000021 /* Sources */,
+				000000000000000000000022 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000028 /* PBXTargetDependency */,
+			);
+			name = NetworkFrameworkDemoTests;
+			productName = NetworkFrameworkDemoTests;
+			productReference = 000000000000000000000009 /* NetworkFrameworkDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000029 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = 00000000000000000000000E /* Build configuration list for PBXProject "NetworkFrameworkDemo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 00000000000000000000000B;
+			productRefGroup = 00000000000000000000000A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000017 /* NetworkFrameworkDemo */,
+				00000000000000000000001F /* NetworkLab */,
+				000000000000000000000026 /* NetworkFrameworkDemoTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000012 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000000F /* App/DemoApp.swift in Sources */,
+				000000000000000000000010 /* App/Session.swift in Sources */,
+				000000000000000000000011 /* Shared/Protocol.swift in Sources */,
+				000000000000000000000031 /* Shared/LabExamples.swift in Sources */,
+				000000000000000000000034 /* Shared/Framing.swift in Sources */,
+				000000000000000000000037 /* Shared/TCPFramedStream.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000018 /* Lab/NetworkLab.swift in Sources */,
+				000000000000000000000019 /* Shared/Protocol.swift in Sources */,
+				000000000000000000000032 /* Shared/LabExamples.swift in Sources */,
+				000000000000000000000035 /* Shared/Framing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000021 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000020 /* Tests/ProtocolTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000028 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000017 /* NetworkFrameworkDemo */;
+			targetProxy = 000000000000000000000027 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		000000000000000000000014 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 33DVPZ7L7T;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.innovation.NetworkFrameworkDemo;
+				PRODUCT_NAME = NetworkFrameworkDemo;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		000000000000000000000015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 33DVPZ7L7T;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.innovation.NetworkFrameworkDemo;
+				PRODUCT_NAME = NetworkFrameworkDemo;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		00000000000000000000001C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.innovation.NetworkLab;
+				PRODUCT_NAME = NetworkLab;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000001D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.innovation.NetworkLab;
+				PRODUCT_NAME = NetworkLab;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		000000000000000000000023 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 33DVPZ7L7T;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.innovation.NetworkFrameworkDemoTests;
+				PRODUCT_NAME = NetworkFrameworkDemoTests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NetworkFrameworkDemo.app/NetworkFrameworkDemo";
+			};
+			name = Debug;
+		};
+		000000000000000000000024 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 33DVPZ7L7T;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.innovation.NetworkFrameworkDemoTests;
+				PRODUCT_NAME = NetworkFrameworkDemoTests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NetworkFrameworkDemo.app/NetworkFrameworkDemo";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000000E /* Build configuration list for PBXProject "NetworkFrameworkDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000C /* Debug */,
+				00000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000016 /* Build configuration list for PBXNativeTarget "NetworkFrameworkDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000014 /* Debug */,
+				000000000000000000000015 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000001E /* Build configuration list for PBXNativeTarget "NetworkLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000001C /* Debug */,
+				00000000000000000000001D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000025 /* Build configuration list for PBXNativeTarget "NetworkFrameworkDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000023 /* Debug */,
+				000000000000000000000024 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000029 /* Project object */;
+}
